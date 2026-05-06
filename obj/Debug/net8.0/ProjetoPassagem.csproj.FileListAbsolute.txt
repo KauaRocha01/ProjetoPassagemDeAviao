@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\ProjetoPassagem\bin\Debug\net8.0\ProjetoPassagem.exe
+C:\Users\fic\Desktop\ProjetoPassagem\bin\Debug\net8.0\ProjetoPassagem.deps.json
+C:\Users\fic\Desktop\ProjetoPassagem\bin\Debug\net8.0\ProjetoPassagem.runtimeconfig.json
+C:\Users\fic\Desktop\ProjetoPassagem\bin\Debug\net8.0\ProjetoPassagem.dll
+C:\Users\fic\Desktop\ProjetoPassagem\bin\Debug\net8.0\ProjetoPassagem.pdb
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.AssemblyInfo.cs
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.dll
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\refint\ProjetoPassagem.dll
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.pdb
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ProjetoPassagem.genruntimeconfig.cache
+C:\Users\fic\Desktop\ProjetoPassagem\obj\Debug\net8.0\ref\ProjetoPassagem.dll
